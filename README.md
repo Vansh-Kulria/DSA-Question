@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0151-reverse-words-in-a-string) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0241-different-ways-to-add-parentheses) |
+| [0257-binary-tree-paths](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0273-integer-to-english-words) |
 | [0392-is-subsequence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0392-is-subsequence) |
 | [0516-longest-palindromic-subsequence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0516-longest-palindromic-subsequence) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0051-n-queens) |
+| [0257-binary-tree-paths](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0494-target-sum) |
 | [0526-beautiful-arrangement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0526-beautiful-arrangement) |
 | [1655-distribute-repeating-integers](https://github.com/Vansh-Kulria/DSA-Question/tree/master/1655-distribute-repeating-integers) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0199-binary-tree-right-side-view) |
+| [0257-binary-tree-paths](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0404-sum-of-left-leaves) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0543-diameter-of-binary-tree) |
@@ -615,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0199-binary-tree-right-side-view) |
+| [0257-binary-tree-paths](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -632,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0199-binary-tree-right-side-view) |
+| [0257-binary-tree-paths](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
