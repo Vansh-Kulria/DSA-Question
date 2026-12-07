@@ -11,12 +11,11 @@
 //             TreeNode* a = q.front(); q.pop();
 //             TreeNode* b = q.front(); q.pop();
 
-//             if (!a && !b) continue;                  // both empty → fine
-//             if (!a || !b) return false;              // only one empty
-//             if (a->val != b->val) return false;      // values differ
-
-//             q.push(a->left);  q.push(b->right);      // outer pair
-//             q.push(a->right); q.push(b->left);       // inner pair
+//             if (!a && !b) continue;                 
+//             if (!a || !b) return false;              
+//             if (a->val != b->val) return false;   
+//             q.push(a->left);  q.push(b->right);     
+//             q.push(a->right); q.push(b->left);       
 //         }
 //         return true;
 //     }
@@ -31,11 +30,10 @@ public:
     }
 
     bool check(TreeNode* a, TreeNode* b) {
-        if (!a && !b) return true;                  // both empty → match
-        if (!a || !b) return false;                 // only one empty → no match
-        if (a->val != b->val) return false;         // values differ
-
-        return check(a->left, b->right)             // outer pair
-            && check(a->right, b->left);            // inner pair
+        if (!a && !b) return true;        
+        if (!a || !b) return false; 
+        if (a->val != b->val) return false;
+        return check(a->left, b->right)
+            && check(a->right, b->left);  
     }
 };
