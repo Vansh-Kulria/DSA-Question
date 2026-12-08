@@ -16,7 +16,7 @@ public:
             long long rightAvg = (i == n - 1) ? 0 : rightSum / (n - i - 1);
 
             long long diff = llabs(leftAvg - rightAvg);
-            if (diff < best) {          // strictly less → keeps smallest index on ties
+            if (diff < best) {          
                 best = diff;
                 ans = i;
             }
