@@ -21,24 +21,20 @@ class BSTIterator {
     }
 
 public:
-    BSTIterator(TreeNode* root) {
-        pushLeft(root);
+    BSTIterator(TreeNode* root) { pushLeft(root); }
+    int next() {
+        TreeNode* node = st.top();
+        st.pop();
+        pushLeft(node->right);
+        return node->val;
     }
-        int next() {
-            TreeNode* node = st.top();
-            st.pop();
-            pushLeft(node->right);
-            return node->val;
-        }
 
-        bool hasNext() {
-            return !st.empty();
-        }
-    };
+    bool hasNext() { return !st.empty(); }
+};
 
-    /**
-     * Your BSTIterator object will be instantiated and called as such:
-     * BSTIterator* obj = new BSTIterator(root);
-     * int param_1 = obj->next();
-     * bool param_2 = obj->hasNext();
-     */
+/**
+ * Your BSTIterator object will be instantiated and called as such:
+ * BSTIterator* obj = new BSTIterator(root);
+ * int param_1 = obj->next();
+ * bool param_2 = obj->hasNext();
+ */
