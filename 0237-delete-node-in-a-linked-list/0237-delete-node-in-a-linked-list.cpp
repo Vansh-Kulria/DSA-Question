@@ -10,7 +10,8 @@ class Solution {
 public:
     void deleteNode(ListNode* node) {
         ListNode* x = node->next;
-        *node = *x;
+        node->val = x->val;
+        node->next = x->next;
         delete x;
     }
 };
