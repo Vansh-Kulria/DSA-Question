@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3983-subsequence-after-one-replacement) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Trie
 |  |
 | ------- |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Divide and Conquer
 |  |
 | ------- |
