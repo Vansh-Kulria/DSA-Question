@@ -1,23 +1,19 @@
 class Solution {
 public:
+
     int secondsBetweenTimes(string startTime, string endTime) {
 
-        stringstream ss1(startTime);
-        stringstream ss2(endTime);
+        int h1 = stoi(startTime.substr(0, 2));
+        int m1 = stoi(startTime.substr(3, 2));
+        int s1 = stoi(startTime.substr(6, 2));
 
-        string h1, m1, s1;
-        string h2, m2, s2;
+        int h2 = stoi(endTime.substr(0, 2));
+        int m2 = stoi(endTime.substr(3, 2));
+        int s2 = stoi(endTime.substr(6, 2));
 
-        getline(ss1, h1, ':');
-        getline(ss1, m1, ':');
-        getline(ss1, s1, ':');
+        int start = h1 * 3600 + m1 * 60 + s1;
 
-        getline(ss2, h2, ':');
-        getline(ss2, m2, ':');
-        getline(ss2, s2, ':');
-
-        int start = stoi(h1)*3600 + stoi(m1)*60 + stoi(s1);
-        int end = stoi(h2)*3600 + stoi(m2)*60 + stoi(s2);
+        int end = h2 * 3600 + m2 * 60 + s2;
 
         return end - start;
     }
