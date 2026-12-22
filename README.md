@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0064-minimum-path-sum) |
+| [0130-surrounded-regions](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0733-flood-fill) |
@@ -560,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0130-surrounded-regions](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0199-binary-tree-right-side-view) |
@@ -620,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0112-path-sum) |
+| [0130-surrounded-regions](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0226-invert-binary-tree) |
@@ -703,6 +707,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/Vansh-Kulria/DSA-Question/tree/master/1020-number-of-enclaves) |
