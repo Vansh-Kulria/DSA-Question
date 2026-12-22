@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0526-beautiful-arrangement) |
+| [0542-01-matrix](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0560-subarray-sum-equals-k) |
 | [0636-exclusive-time-of-functions](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0645-set-mismatch) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0064-minimum-path-sum) |
 | [0200-number-of-islands](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0994-rotting-oranges) |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0526-beautiful-arrangement) |
+| [0542-01-matrix](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0583-delete-operation-for-two-strings) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -623,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0404-sum-of-left-leaves) |
+| [0542-01-matrix](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0662-maximum-width-of-binary-tree) |
