@@ -342,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0241-different-ways-to-add-parentheses) |
 | [0268-missing-number](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/1201-ugly-number-iii) |
@@ -891,4 +892,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
