@@ -2,20 +2,20 @@ class Solution {
 public:
     // USING DFS
     bool dfs(int node, vector<vector<int>>& adj, vector<int>& vis,
-             vector<int>& pathVis,vector<int> &check) {
+             vector<int>& pathVis) {
         vis[node] = 1;
         pathVis[node] = 1;
 
         for (auto adjNode : adj[node]) {
             if (!vis[adjNode]) {
-                if (dfs(adjNode, adj, vis, pathVis, check) == true) {
+                if (dfs(adjNode, adj, vis, pathVis) == true) {
                     return true;
                 }
             } else if (pathVis[adjNode] == 1) {
                 return true;
             }
         }
-        check[node] = 1;
+
         pathVis[node] = 0;
         return false;
     }
@@ -24,14 +24,14 @@ public:
         vector<int> vis(n, 0);
         vector<int> pathVis(n, 0);
         vector<int> safeNode;
-        vector<int>check(n,0);
+
         for (int i = 0; i < n; i++) {
             if (!vis[i]) {
-                dfs(i, graph, vis, pathVis,check);
+                dfs(i, graph, vis, pathVis);
             }
         }
         for (int i = 0; i < n; i++) {
-            if (check[i] == 1)
+            if (pathVis[i] == 0)
                 safeNode.push_back(i);
         }
         return safeNode;
