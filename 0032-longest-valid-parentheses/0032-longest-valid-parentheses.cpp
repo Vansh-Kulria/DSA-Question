@@ -1,91 +1,50 @@
-
-
-// class Solution {
-// public:
-//     int longestValidParentheses(string s) {
-
-//         stack<int> st;
-//         st.push(-1);
-
-//         int ans = 0;
-
-//         for(int i = 0; i < s.size(); i++) {
-
-//             if(s[i] == '(') {
-//                 st.push(i);
-//             }
-//             else {
-
-//                 st.pop();
-
-//                 if(st.empty()) {
-//                     st.push(i);
-//                 }
-//                 else {
-//                     ans = max(ans, i - st.top());
-//                 }
-//             }
-//         }
-
-//         return ans;
-//     }
-// };
-
-
 class Solution {
 public:
     int longestValidParentheses(string s) {
+        stack<char> st;
+        int length1 = 0;
+        int ans1 = 0;
+        for (char ch : s) {
 
-        int n = s.size();
-        int ans = 0;
+            if (ch == '(') {
+                st.push(ch);
+            } else {
+                if (!st.empty()) {
+                    length1++;
+                    st.pop();
+                    if (st.empty()) {
+                        ans1 = max(length1, ans1);
+                    }
 
-        // Left -> Right
-        int open = 0, close = 0;
-
-        for (int i = 0; i < n; i++) {
-
-            if (s[i] == '(')
-                open++;
-            else
-                close++;
-
-            // Too many ')' -> this part can never be valid
-            if (close > open) {
-                open = 0;
-                close = 0;
-            }
-
-            // Valid substring
-            if (open == close) {
-                int current = open + close;
-                ans = max(ans, current);
+                } else {
+                    length1 = 0;
+                    continue;
+                }
             }
         }
 
-        // Right -> Left
-        open = 0;
-        close = 0;
+        st = stack<char>();
 
-        for (int i = n - 1; i >= 0; i--) {
+        int length2 = 0;
+        int ans2 = 0;
+        for (int i = s.size() - 1; i >= 0; i--) {
+            char ch = s[i];
+            if (ch == ')') {
+                st.push(ch);
+            } else {
+                if (!st.empty()) {
+                    st.pop();
+                    length2++;
+                    if (st.empty()) {
+                        ans2 = max(length2, ans2);
+                    }
 
-            if (s[i] == '(')
-                open++;
-            else
-                close++;
-
-            // Too many '(' when looking from right
-            if (open > close) {
-                open = 0;
-                close = 0;
-            }
-
-            // Valid substring
-            if (open == close) {
-                int current = open + close;
-                ans = max(ans, current);
+                } else {
+                    length2 = 0;
+                    continue;
+                }
             }
         }
-
-        return ans;
+        return max(ans1, ans2) * 2;
     }
 };
