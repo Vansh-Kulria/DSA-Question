@@ -1,8 +1,8 @@
 class Solution {
 public:
     // USING DFS
-    bool dfs(int node, vector<vector<int>>& adj, vector<int>& vis,
-             vector<int>& pathVis) {
+    bool dfs(int node, vector<vector<int>>& adj, vector<bool>& vis,
+             vector<bool>& pathVis) {
         vis[node] = 1;
         pathVis[node] = 1;
 
@@ -21,8 +21,8 @@ public:
     bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
         // if cycle in directed graph return false;
         // otherwise true;
-        vector<int> vis(numCourses, 0);
-        vector<int> pathVis(numCourses, 0);
+        vector<bool> vis(numCourses, 0);
+        vector<bool> pathVis(numCourses, 0);
         vector<vector<int>> adj(numCourses);
         for (int i = 0; i < prerequisites.size(); i++) {
             adj[prerequisites[i][1]].push_back(prerequisites[i][0]);
