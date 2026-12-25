@@ -1,18 +1,18 @@
 class Solution {
 public:
     int longestValidParentheses(string s) {
-        stack<char> st;
+        int count = 0;
         int length1 = 0;
         int ans1 = 0;
         for (char ch : s) {
 
             if (ch == '(') {
-                st.push(ch);
+                count++;
             } else {
-                if (!st.empty()) {
+                if (count != 0) {
                     length1++;
-                    st.pop();
-                    if (st.empty()) {
+                    count--;
+                    if (count == 0) {
                         ans1 = max(length1, ans1);
                     }
 
@@ -23,19 +23,19 @@ public:
             }
         }
 
-        st = stack<char>();
+        count = 0;
 
         int length2 = 0;
         int ans2 = 0;
         for (int i = s.size() - 1; i >= 0; i--) {
             char ch = s[i];
             if (ch == ')') {
-                st.push(ch);
+                count++;
             } else {
-                if (!st.empty()) {
-                    st.pop();
+                if (count!=0) {
+                    count--;
                     length2++;
-                    if (st.empty()) {
+                    if (count==0) {
                         ans2 = max(length2, ans2);
                     }
 
