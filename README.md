@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2409-count-days-spent-together) |
+| [2490-circular-sentence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2490-circular-sentence) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
