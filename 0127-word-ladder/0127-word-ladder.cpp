@@ -1,51 +1,34 @@
 class Solution {
 public:
-    int ladderLength(string beginWord, string endWord,
-                     vector<string>& wordList) {
-        if (find(wordList.begin(), wordList.end(), beginWord) ==
-            wordList.end()) {
-            wordList.push_back(beginWord);
-        }
-
-        int n = wordList.size();
-        int wordL = beginWord.size();
-        unordered_map<string, vector<string>> adj;
-
-        for (int i = 0; i < n - 1; i++) {
-            for (int j = i + 1; j < n; j++) {
-                const string& a = wordList[i]; // & avoids copying
-                const string& b = wordList[j];
-
-                int cnt = 0;
-                for (int k = 0; k < wordL; k++) {
-                    if (a[k] != b[k])
-                        cnt++;
-                }
-                if (cnt == 1) {
-                    adj[a].push_back(b);
-                    adj[b].push_back(a);
-                }
-            }
-        }
-
-        unordered_map<string, bool> vis;
+    int ladderLength(string startWord, string targetWord, vector<string>& wordList) {
+        // Queue stores {word, steps}
         queue<pair<string, int>> q;
+        q.push({startWord, 1});
 
-        q.push({beginWord, 1});
-        vis[beginWord] = true;
+        // Push all words from wordList into an unordered_set for O(1) average lookup
+        unordered_set<string> st(wordList.begin(), wordList.end());
+        st.erase(startWord);
 
         while (!q.empty()) {
-            auto [word, count] = q.front();
+            string word = q.front().first;
+            int steps = q.front().second;
             q.pop();
 
-            if (word == endWord)
-                return count;
+            // Return steps as soon as we reach the targetWord
+            if (word == targetWord) return steps;
 
-            for (auto& next : adj[word]) {
-                if (!vis[next]) {
-                    vis[next] = true;
-                    q.push({next, count + 1});
+            // Try changing each character of the word from 'a' to 'z'
+            for (int i = 0; i < word.size(); i++) {
+                char original = word[i];
+                for (char ch = 'a'; ch <= 'z'; ch++) {
+                    word[i] = ch;
+                    // If the transformed word exists in the set
+                    if (st.find(word) != st.end()) {
+                        st.erase(word);
+                        q.push({word, steps + 1});
+                    }
                 }
+                word[i] = original;
             }
         }
         return 0;
