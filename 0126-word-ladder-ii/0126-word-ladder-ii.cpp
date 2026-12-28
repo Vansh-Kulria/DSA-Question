@@ -1,74 +1,68 @@
-#include <vector>
-#include <string>
-#include <unordered_map>
-#include <unordered_set>
-#include <queue>
-#include <algorithm>
-
-using namespace std;
-
 class Solution {
-public:
-    vector<vector<string>> findLadders(string beginWord, string endWord, vector<string>& wordList) {
-        unordered_map<string, int> depthMap;
-        vector<vector<string>> ans;
-        
-        // BFS to find the shortest path
-        unordered_set<string> wordSet(wordList.begin(), wordList.end());
-        queue<string> q;
-        q.push(beginWord);
-        depthMap[beginWord] = 1;
-        wordSet.erase(beginWord);
-        
-        while (!q.empty()) {
-            string word = q.front();
-            q.pop();
-            int steps = depthMap[word];
-            if (word == endWord) break;
-            for (int i = 0; i < word.size(); ++i) {
-                char original = word[i];
-                for (char ch = 'a'; ch <= 'z'; ++ch) {
-                    word[i] = ch;
-                    if (wordSet.count(word)) {
-                        q.push(word);
-                        wordSet.erase(word);
-                        depthMap[word] = steps + 1;
-                    }
-                }
-                word[i] = original;
-            }
-        }
-        
-        // DFS to find all paths
-        if (depthMap.count(endWord)) {
-            vector<string> seq = {endWord};
-            dfs(endWord, beginWord, seq, depthMap, ans);
-        }
-        
-        return ans;
-    }
-    
+    unordered_map<string, int> mpp;
+    vector<vector<string>> ans;
+    string b;
+
 private:
-    void dfs(string word, string beginWord, vector<string>& seq, unordered_map<string, int>& depthMap, vector<vector<string>>& ans) {
-        if (word == beginWord) {
+    void dfs(string word, vector<string>& seq) {
+        if (word == b) {
             reverse(seq.begin(), seq.end());
             ans.push_back(seq);
+            // Reverse back so recursion/pop_back isn't disturbed
             reverse(seq.begin(), seq.end());
             return;
         }
-        
-        int steps = depthMap[word];
-        for (int i = 0; i < word.size(); ++i) {
+        int steps = mpp[word];
+        int sz = word.size();
+        for (int i = 0; i < sz; i++) {
             char original = word[i];
-            for (char ch = 'a'; ch <= 'z'; ++ch) {
+            for (char ch = 'a'; ch <= 'z'; ch++) {
                 word[i] = ch;
-                if (depthMap.count(word) && depthMap[word] + 1 == steps) {
+                if (mpp.find(word) != mpp.end() && mpp[word] + 1 == steps) {
                     seq.push_back(word);
-                    dfs(word, beginWord, seq, depthMap, ans);
+                    dfs(word, seq);
                     seq.pop_back();
                 }
             }
             word[i] = original;
         }
+    }
+
+public:
+    vector<vector<string>> findLadders(string beginWord, string endWord,
+                                       vector<string>& wordList) {
+        unordered_set<string> st(wordList.begin(), wordList.end());
+        queue<string> q;
+        b = beginWord;
+        q.push(beginWord);
+        mpp[beginWord] = 1;
+        int sz = beginWord.size();
+        st.erase(beginWord);
+        while (!q.empty()) {
+            string word = q.front();
+            int steps = mpp[word];
+            q.pop();
+            // Stop early once endWord is reached
+            if (word == endWord)
+                break;
+            for (int i = 0; i < sz; i++) {
+                char original = word[i];
+                for (char ch = 'a'; ch <= 'z'; ch++) {
+                    word[i] = ch;
+                    if (st.count(word)) {
+                        q.push(word);
+                        st.erase(word);
+                        mpp[word] = steps + 1;
+                    }
+                }
+                word[i] = original;
+            }
+        }
+        if (mpp.find(endWord) != mpp.end()) {
+            vector<string> seq;
+            seq.push_back(endWord);
+            dfs(endWord, seq);
+        }
+        return ans;
     }
 };
