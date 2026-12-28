@@ -1,64 +1,74 @@
+#include <vector>
+#include <string>
+#include <unordered_map>
+#include <unordered_set>
+#include <queue>
+#include <algorithm>
+
+using namespace std;
+
 class Solution {
-    unordered_map<string, vector<string>> parents;
-    vector<vector<string>> ans;
-    vector<string> path;
-
-    void dfs(const string& word, const string& beginWord) {
-        path.push_back(word);
-        if (word == beginWord) {
-            ans.push_back(vector<string>(path.rbegin(), path.rend())); // reversed
-        } else {
-            for (auto& p : parents[word])
-                dfs(p, beginWord);
-        }
-        path.pop_back();   // backtrack
-    }
-
 public:
-    vector<vector<string>> findLadders(string beginWord, string endWord,
-                                       vector<string>& wordList) {
-        // 1. Build graph (same as your code)
-        if (find(wordList.begin(), wordList.end(), beginWord) == wordList.end())
-            wordList.push_back(beginWord);
-
-        int n = wordList.size(), wordL = beginWord.size();
-        unordered_map<string, vector<string>> adj;
-        for (int i = 0; i < n - 1; i++) {
-            for (int j = i + 1; j < n; j++) {
-                int cnt = 0;
-                for (int k = 0; k < wordL; k++)
-                    if (wordList[i][k] != wordList[j][k]) cnt++;
-                if (cnt == 1) {
-                    adj[wordList[i]].push_back(wordList[j]);
-                    adj[wordList[j]].push_back(wordList[i]);
-                }
-            }
-        }
-
-        // 2. BFS: store distance and parents
-        unordered_map<string, int> dist;
+    vector<vector<string>> findLadders(string beginWord, string endWord, vector<string>& wordList) {
+        unordered_map<string, int> depthMap;
+        vector<vector<string>> ans;
+        
+        // BFS to find the shortest path
+        unordered_set<string> wordSet(wordList.begin(), wordList.end());
         queue<string> q;
         q.push(beginWord);
-        dist[beginWord] = 1;
-
+        depthMap[beginWord] = 1;
+        wordSet.erase(beginWord);
+        
         while (!q.empty()) {
             string word = q.front();
             q.pop();
-            if (word == endWord) break;   // all its parents are already saved
-
-            for (auto& next : adj[word]) {
-                if (!dist.count(next)) {
-                    dist[next] = dist[word] + 1;
-                    parents[next].push_back(word);
-                    q.push(next);
-                } else if (dist[next] == dist[word] + 1) {
-                    parents[next].push_back(word);
+            int steps = depthMap[word];
+            if (word == endWord) break;
+            for (int i = 0; i < word.size(); ++i) {
+                char original = word[i];
+                for (char ch = 'a'; ch <= 'z'; ++ch) {
+                    word[i] = ch;
+                    if (wordSet.count(word)) {
+                        q.push(word);
+                        wordSet.erase(word);
+                        depthMap[word] = steps + 1;
+                    }
                 }
+                word[i] = original;
             }
         }
-
-        // 3. Walk back from endWord to beginWord
-        if (dist.count(endWord)) dfs(endWord, beginWord);
+        
+        // DFS to find all paths
+        if (depthMap.count(endWord)) {
+            vector<string> seq = {endWord};
+            dfs(endWord, beginWord, seq, depthMap, ans);
+        }
+        
         return ans;
+    }
+    
+private:
+    void dfs(string word, string beginWord, vector<string>& seq, unordered_map<string, int>& depthMap, vector<vector<string>>& ans) {
+        if (word == beginWord) {
+            reverse(seq.begin(), seq.end());
+            ans.push_back(seq);
+            reverse(seq.begin(), seq.end());
+            return;
+        }
+        
+        int steps = depthMap[word];
+        for (int i = 0; i < word.size(); ++i) {
+            char original = word[i];
+            for (char ch = 'a'; ch <= 'z'; ++ch) {
+                word[i] = ch;
+                if (depthMap.count(word) && depthMap[word] + 1 == steps) {
+                    seq.push_back(word);
+                    dfs(word, beginWord, seq, depthMap, ans);
+                    seq.pop_back();
+                }
+            }
+            word[i] = original;
+        }
     }
 };
