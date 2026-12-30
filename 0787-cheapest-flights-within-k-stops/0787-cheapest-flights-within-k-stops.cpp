@@ -6,30 +6,29 @@ public:
             adj[it[0]].push_back({it[1], it[2]});
         }
 
-        // {cost, {node, stops}}, smallest cost on top
-        priority_queue<pair<int, pair<int,int>>,
-                       vector<pair<int, pair<int,int>>>,
-                       greater<pair<int, pair<int,int>>>> pq;
-        pq.push({0, {src, 0}});
+        // {stop, {node, cost}}, smallest cost on top
+        queue<pair<int,pair<int,int>>>q;
+        q.push({0, {src, 0}});
 
-        vector<int> minStops(n, 1e9);   // stops, not cost
+        vector<int> mincost(n, 1e9);
 
-        while (!pq.empty()) {
-            auto it = pq.top();
-            pq.pop();
-            int cost = it.first;
+        while (!q.empty()) {
+            auto it = q.front();
+            q.pop();
+            int stop = it.first;
             int node = it.second.first;
-            int stops = it.second.second;
+            int cost = it.second.second;
 
-            if (node == dst) return cost;
-
-            if (stops > K || stops >= minStops[node]) continue;
-            minStops[node] = stops;
+            if(stop > K) continue;
 
             for (auto &iter : adj[node]) {
-                pq.push({cost + iter.second, {iter.first, stops + 1}});
+                if(cost + iter.second < mincost[iter.first] && stop <= K){
+                    mincost[iter.first] = cost + iter.second;
+                q.push({stop + 1, {iter.first, iter.second+cost}});
+                }
             }
         }
-        return -1;
+        if(mincost[dst] == 1e9) return -1;
+        return mincost[dst];
     }
 };
