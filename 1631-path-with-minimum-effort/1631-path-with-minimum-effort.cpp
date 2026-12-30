@@ -23,8 +23,11 @@ public:
             int effort = it[0];
             int r = it[1];
             int c = it[2];
+            
             if (r == n - 1 && c == m - 1)
                 return effort; // in priority queue it would be the minimum
+            
+            if(effort > dist[r][c]) continue;
 
             for (int i = 0; i < 4; i++) {
                 int nrow = r + dr[i];
