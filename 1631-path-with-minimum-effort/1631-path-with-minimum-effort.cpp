@@ -17,27 +17,30 @@ public:
         int dc[] = {0, 0, -1, 1};
 
         while (!pq.empty()) {
-              auto it = pq.top();
+            auto it = pq.top();
             pq.pop();
 
             int effort = it[0];
             int r = it[1];
             int c = it[2];
+            if (r == n - 1 && c == m - 1)
+                return effort; // in priority queue it would be the minimum
 
             for (int i = 0; i < 4; i++) {
                 int nrow = r + dr[i];
                 int ncol = c + dc[i];
 
-                if(nrow < n && nrow >= 0 && ncol < m && ncol >= 0){
-                    int newEffort = max(effort, abs(heights[nrow][ncol] - heights[r][c]));
-                    if(newEffort < dist[nrow][ncol]){
+                if (nrow < n && nrow >= 0 && ncol < m && ncol >= 0) {
+                    int newEffort =
+                        max(effort, abs(heights[nrow][ncol] - heights[r][c]));
+                    if (newEffort < dist[nrow][ncol]) {
                         dist[nrow][ncol] = newEffort;
 
-                        pq.push({newEffort,nrow,ncol});
+                        pq.push({newEffort, nrow, ncol});
                     }
                 }
             }
         }
-        return dist[n-1][m-1];
+        return dist[n - 1][m - 1];
     }
 };
