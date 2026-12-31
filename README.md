@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3698-split-array-with-minimum-difference](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3698-split-array-with-minimum-difference) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vansh-Kulria/DSA-Question/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3698-split-array-with-minimum-difference](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3698-split-array-with-minimum-difference) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
