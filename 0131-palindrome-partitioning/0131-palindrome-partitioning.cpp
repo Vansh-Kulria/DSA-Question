@@ -1,37 +1,55 @@
 class Solution {
 public:
-    bool isPalindrom(string& s, int i, int j) {
-        while (i <= j) {
-            if (s[i] != s[j])
-                return false;
-            i++;
-            j--;
-        }
-        return true;
-    }
 
-    void solve(string& s, int idx, vector<vector<string>>& ans,
-               vector<string>& temp) {
-        // base case;
-        if (idx == s.size()) {
+    vector<vector<string>> ans;
+    vector<vector<bool>> dp;
+
+    void solve(int idx, string &s, vector<string>& temp) {
+
+        if(idx == s.size()) {
             ans.push_back(temp);
             return;
         }
 
-        for (int i = idx; i < s.size(); i++) {
-            if (isPalindrom(s, idx, i)) {
-                temp.push_back(s.substr(idx, i - idx + 1));
-                solve(s, i + 1, ans, temp);
+        for(int i = idx; i < s.size(); i++) {
+
+            if(dp[idx][i]) {
+
+                temp.push_back(s.substr(idx, i-idx+1));
+
+                solve(i+1, s, temp);
+
                 temp.pop_back();
             }
         }
     }
 
     vector<vector<string>> partition(string s) {
-        vector<vector<string>> ans;
+
+        int n = s.size();
+
+        dp.assign(n, vector<bool>(n, false));
+
+        // Precompute palindromes
+        for(int i = n-1; i >= 0; i--) {
+
+            for(int j = i; j < n; j++) {
+
+                if(s[i] == s[j]) {
+
+                    if(j-i <= 1)
+                        dp[i][j] = true;
+
+                    else
+                        dp[i][j] = dp[i+1][j-1];
+                }
+            }
+        }
+
         vector<string> temp;
 
-        solve(s, 0, ans, temp);
+        solve(0, s, temp);
+
         return ans;
     }
 };
