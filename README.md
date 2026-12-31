@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0171-excel-sheet-column-number) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0126-word-ladder-ii) |
+| [0131-palindrome-partitioning](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0494-target-sum) |
 | [0526-beautiful-arrangement](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0526-beautiful-arrangement) |
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0131-palindrome-partitioning) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/0213-house-robber-ii) |
