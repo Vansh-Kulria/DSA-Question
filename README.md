@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2490-circular-sentence](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2490-circular-sentence) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -598,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/Vansh-Kulria/DSA-Question/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/Vansh-Kulria/DSA-Question/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Vansh-Kulria/DSA-Question/tree/master/2295-replace-elements-in-an-array) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vansh-Kulria/DSA-Question/tree/master/3867-sum-of-gcd-of-formed-pairs) |
